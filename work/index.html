@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>try{const t=localStorage.getItem("color-scheme");if(t)document.querySelector('meta[name="color-scheme"]').content=t;}catch{}</script>
+  <title>ArmLawDesk — Armenian Law Brief</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <img src="assets/images/logo.svg" alt="ArmLawDesk" width="40" height="40">
+        <div class="brand-text">
+          <h1>ArmLawDesk Legal Brief</h1>
+          <p id="header-subtitle">Loading brief metadata…</p>
+        </div>
+      </div>
+      <div class="header-controls">
+        <nav class="page-switch" aria-label="Workspace view">
+          <a href="index.html" class="switch-link" aria-current="page">Briefs</a>
+          <a href="redline.html" class="switch-link">Redlines</a>
+        </nav>
+        <label for="brief-select">Brief date</label>
+        <select id="brief-select" aria-label="Select brief date"></select>
+        <button type="button" id="theme-toggle" class="btn-ghost theme-toggle" aria-label="Toggle color theme">
+          <span class="when-light">Dark mode</span>
+          <span class="when-dark">Light mode</span>
+        </button>
+        <button type="button" class="btn-ghost" onclick="window.print()">Print</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="summary-band" aria-label="Brief summary">
+    <div class="wrap summary-inner" id="summary-stats"></div>
+  </section>
+
+  <div class="toolbar">
+    <div class="wrap toolbar-inner">
+      <div class="search-box">
+        <label for="search-input" class="sr-only">Search findings and quotes</label>
+        <input type="search" id="search-input" placeholder="Search titles, act numbers, #IDs, or Armenian quotes…">
+      </div>
+      <div class="filter-group" role="group" aria-label="Priority filter">
+        <button type="button" class="pill" data-priority="all" aria-pressed="true">All</button>
+        <button type="button" class="pill" data-priority="act-now" aria-pressed="false">Act now</button>
+        <button type="button" class="pill" data-priority="worth-knowing" aria-pressed="false">Worth knowing</button>
+      </div>
+      <label for="practice-filter" class="sr-only">Filter by practice</label>
+      <select id="practice-filter"></select>
+      <label for="sort-select" class="sr-only">Sort findings</label>
+      <select id="sort-select">
+        <option value="priority">Sort: Priority</option>
+        <option value="published">Sort: Published date</option>
+        <option value="effective">Sort: Effective / deadline</option>
+        <option value="source">Sort: Source</option>
+      </select>
+      <button type="button" class="btn-subtle" id="expand-all-btn">Open quotes</button>
+      <button type="button" class="btn-subtle" id="collapse-all-btn">Close quotes</button>
+      <span class="result-count" id="result-count" aria-live="polite"></span>
+    </div>
+  </div>
+
+  <main class="wrap workspace">
+    <aside class="sidebar" aria-label="Navigation and source filters">
+      <nav class="side-block" aria-label="Brief contents">
+        <h2 class="side-title">Contents</h2>
+        <ol class="toc-list" id="toc-list"></ol>
+      </nav>
+      <div class="side-block">
+        <h2 class="side-title">Filter by source</h2>
+        <div class="source-chips" id="source-chips"></div>
+      </div>
+    </aside>
+
+    <div class="content-col">
+      <div class="empty-state" id="loading-state">Loading modular findings…</div>
+
+      <section id="act-now-section" hidden>
+        <div class="section-head sec-act">
+          <h2><span class="sec-dot" aria-hidden="true"></span>Act now</h2>
+          <span class="sec-meta" id="act-now-meta"></span>
+        </div>
+        <div class="cards" id="act-now-cards"></div>
+      </section>
+
+      <section id="worth-section" hidden>
+        <div class="section-head">
+          <h2><span class="sec-dot" aria-hidden="true"></span>Worth knowing</h2>
+          <span class="sec-meta" id="worth-meta"></span>
+        </div>
+        <div class="cards" id="worth-cards"></div>
+      </section>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <p>No findings match the current filters.</p>
+        <button type="button" class="btn-subtle" id="reset-filters-btn">Reset filters</button>
+      </div>
+
+      <section id="leftout-section" hidden>
+        <div class="section-head">
+          <h2>Left out</h2>
+          <span class="sec-meta">Every remaining item accounted for by reason</span>
+        </div>
+        <div class="panel">
+          <ul class="leftout-list" id="leftout-list"></ul>
+        </div>
+      </section>
+
+      <section id="coverage-section" hidden>
+        <div class="section-head">
+          <h2>Coverage</h2>
+          <span class="sec-meta">Watched official sources</span>
+        </div>
+        <div class="panel">
+          <div class="coverage-grid" id="coverage-grid"></div>
+          <p class="not-watched" id="not-watched"></p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>ArmLawDesk Armenian law desk · Draft summary — verify against official texts</span>
+      <span id="footer-source"></span>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+  <script src="findings/index.js"></script>
+</body>
+</html>

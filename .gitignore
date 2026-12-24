@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.claude/settings.local.json
+template/*.docx
+library/*
+!library/.gitkeep
+inbox/*
+!inbox/.gitkeep
+work/*.md
+work/*.docx
+work/*.txt
+work/findings/20*/
+work/redlines/*-to-*/

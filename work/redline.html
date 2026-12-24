@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="hy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>try{const t=localStorage.getItem("color-scheme");if(t)document.querySelector('meta[name="color-scheme"]').content=t;}catch{}</script>
+  <title>ArmLawDesk — Redline</title>
+  <link rel="stylesheet" href="assets/redline.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <a href="index.html" class="brand-link" aria-label="Back to ArmLawDesk briefs">
+          <img src="assets/images/logo.svg" alt="ArmLawDesk" width="40" height="40">
+        </a>
+        <div class="brand-text">
+          <h1 id="doc-title">Loading redline…</h1>
+          <p id="doc-subtitle" class="subtitle"></p>
+        </div>
+      </div>
+      <div class="header-controls">
+        <nav class="page-switch" aria-label="Workspace view">
+          <a href="index.html" class="switch-link" data-t="navBriefs">Briefs</a>
+          <a href="redline.html" class="switch-link" aria-current="page" data-t="navRedlines">Redlines</a>
+        </nav>
+        <div class="languages" role="group" aria-label="Language">
+          <button type="button" data-language="hy" lang="hy" aria-pressed="false">Հայ</button>
+          <button type="button" data-language="en" lang="en" aria-pressed="false">Eng</button>
+        </div>
+        <button type="button" id="theme-toggle" class="btn-ghost theme-toggle" aria-label="Toggle color theme">
+          <span class="when-light">Dark mode</span>
+          <span class="when-dark">Light mode</span>
+        </button>
+      </div>
+    </div>
+    <div class="wrap versions-wrap">
+      <div class="doc-picker">
+        <label for="redline-select" data-t="redlineLabel">Redline</label>
+        <select id="redline-select" aria-label="Select redline comparison"></select>
+        <span class="doc-meta" id="doc-count-note"></span>
+      </div>
+      <div class="versions" id="versions"></div>
+    </div>
+  </header>
+
+  <div class="bar" id="bar">
+    <div class="wrap bar-inner">
+      <input type="search" id="search" data-t="search" placeholder="Search the old and the new text" aria-label="Search the old and the new text">
+      <div class="group">
+        <button type="button" id="previous" data-t="previous" title="Previous change" aria-label="Previous change">↑</button>
+        <span id="count">0</span>
+        <button type="button" id="next" data-t="next" title="Next change" aria-label="Next change">↓</button>
+      </div>
+      <div class="group" id="filters"></div>
+      <div class="group">
+        <button type="button" id="side" data-t="side" aria-pressed="false">Side by side</button>
+        <button type="button" id="whole" data-t="whole" aria-pressed="false">Whole act</button>
+        <button type="button" id="print" data-t="print">Print</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap body">
+    <nav id="toc" data-t="menu" aria-label="List of changes">
+      <ol id="toc-list"></ol>
+    </nav>
+    <div class="content-col">
+      <div id="loading" class="status-box">Loading modular redline…</div>
+      <main id="main"></main>
+      <p id="nothing" class="status-box" data-t="nothing" role="status" hidden>Nothing found.</p>
+      <div id="page-changes"></div>
+      <footer>
+        <p data-t="hint">Struck through: removed. Underlined: added. Differences only in spaces, quotation marks and hyphens are not shown.</p>
+        <p lang="hy" id="disclaimer-hy"></p>
+        <p lang="en" id="disclaimer-en"></p>
+        <p class="soft" id="chunk-info"></p>
+      </footer>
+    </div>
+  </div>
+
+  <script src="assets/redline.js"></script>
+  <script src="redlines/index.js"></script>
+</body>
+</html>

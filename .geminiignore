@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+library/inbox.lock
+library/inbox.json.tmp.*

@@ -1,0 +1,71 @@
+{
+  "autoMemoryEnabled": false,
+  "disableAllHooks": true,
+  "disableBundledSkills": true,
+  "disableClaudeAiConnectors": true,
+  "claudeMdExcludes": [
+    "**/.claude/CLAUDE.md"
+  ],
+  "skillOverrides": {
+    "today": "on",
+    "change": "on",
+    "memo": "on",
+    "comment": "on",
+    "alert": "on",
+    "verify": "on"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/new.py)",
+      "Bash(python3 tools/new.py *)",
+      "Bash(python3 tools/done.py *)",
+      "Bash(python3 tools/find.py *)",
+      "Bash(python3 tools/rulings.py *)",
+      "Bash(python3 tools/save.py *)",
+      "Bash(python3 tools/compare.py *)",
+      "Bash(python3 tools/check.py *)",
+      "Bash(python3 tools/privacy.py *)",
+      "Bash(python3 tools/word.py *)",
+      "Bash(python3 tools/approve.py *)",
+      "Bash(python3 tools/still.py)",
+      "Bash(python tools/new.py)",
+      "Bash(python tools/new.py *)",
+      "Bash(python tools/done.py *)",
+      "Bash(python tools/find.py *)",
+      "Bash(python tools/rulings.py *)",
+      "Bash(python tools/save.py *)",
+      "Bash(python tools/compare.py *)",
+      "Bash(python tools/check.py *)",
+      "Bash(python tools/privacy.py *)",
+      "Bash(python tools/word.py *)",
+      "Bash(python tools/approve.py *)",
+      "Bash(python tools/still.py)",
+      "Bash(py -3 tools/new.py)",
+      "Bash(py -3 tools/new.py *)",
+      "Bash(py -3 tools/done.py *)",
+      "Bash(py -3 tools/find.py *)",
+      "Bash(py -3 tools/rulings.py *)",
+      "Bash(py -3 tools/save.py *)",
+      "Bash(py -3 tools/compare.py *)",
+      "Bash(py -3 tools/check.py *)",
+      "Bash(py -3 tools/privacy.py *)",
+      "Bash(py -3 tools/word.py *)",
+      "Bash(py -3 tools/approve.py *)",
+      "Bash(py -3 tools/still.py)",
+      "WebSearch",
+      "Edit(/work/**)",
+      "Edit(/library/**)",
+      "Edit(/watch.md)"
+    ],
+    "deny": [
+      "Edit(/tools/**)",
+      "Edit(/AGENTS.md)",
+      "Edit(/CLAUDE.md)",
+      "Edit(/.claude/**)",
+      "Edit(/.agents/**)",
+      "Edit(/rules/**)",
+      "Edit(/watch-presets/**)",
+      "Edit(/template/**)"
+    ]
+  }
+}

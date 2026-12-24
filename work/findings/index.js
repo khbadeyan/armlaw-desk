@@ -1,0 +1,3 @@
+window.ARMLAW.registerManifest({
+  briefs: [],
+});

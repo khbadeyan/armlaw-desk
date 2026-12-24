@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Start with ArmLawDesk</title>
+<link rel="stylesheet" href="guide/start.css">
+<script src="guide/start.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <span class="mark">ArmLawDesk</span>
+  <nav aria-label="On this page"><a href="#start">Start</a><a href="#ask">What it can do</a><a href="#trust">Trust it?</a><a href="#help">Help</a></nav>
+  <a class="lang" href="START-hy.html" lang="hy" hreflang="hy">Հայերեն</a>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>What changed in the law? Ask, and see the official words.</h1>
+    <p class="lead">ArmLawDesk is a folder you open in Claude Desktop or Antigravity, on Mac or Windows. It reads Armenia’s official legal sites, sorts updates by your practice, and drafts checked memos and redlines. You verify and sign.</p>
+    <div class="actions"><a class="go main" href="#start">Start in 3 steps</a><a class="go" href="#ask">See everything it can do</a></div>
+  </div>
+  <figure class="chat">
+    <div class="you">/today</div>
+    <div class="px"><p>I sorted 123 new documents. These need you first:</p><ul><li><b>27 December 2026</b>Criteria for critical information infrastructure take effect</li><li><b>30 December 2026</b>Comments close on the draft about voluntary cybersecurity duties</li><li><b>1 January 2027</b>Procurement notices move to a single platform</li></ul></div>
+    <div class="px"><p>The Central Bank set its policy rate at 7.25%. <button type="button" class="source" aria-expanded="true" aria-controls="q1" aria-label="Show the official words of source S1">S1</button></p><div class="quote" id="q1"><p lang="hy">«Հայաստանի Հանրապետության կենտրոնական բանկի քաղաքականության տոկոսադրույքը սահմանել <mark>7.25%</mark>»</p><p>Central Bank decision 324-Լ of 15 December 2026, point 1. <a href="https://www.cba.am/hy/Board-decisions/11027/">cba.am</a></p></div></div>
+    <figcaption>From a sample run on 19 December 2026, shortened. Here you can press S1. In chat, write: “Show me the words behind S1.”</figcaption>
+  </figure>
+</div></div>
+
+<section id="start"><div class="wrap">
+  <h2>Start in 3 steps</h2>
+  <p class="intro">You do not need to know anything about programming. Ask first whether ArmLawDesk is already set up on this computer. Type in the message box and press Enter.</p>
+  <ol class="steps">
+    <li><div class="with-window"><div><h3>Open the folder in Claude Desktop, Antigravity, or Codex</h3><p><b>Claude Desktop (Mac or Windows):</b> sign in with the firm’s account, choose <b>Code</b>, click <b>Open a folder</b>, pick <b>armlaw-desk</b>, and set <b>Runs on</b> to <b>Local</b>. <b>Terminal:</b> double-click <b>claude-code-mode.command</b> (Mac) or <b>claude-code-mode.bat</b> (Windows). <b>Antigravity:</b> open <b>armlaw-desk</b> and select the <b>armlaw-desk</b> agent. <b>Codex (App or CLI):</b> open <b>armlaw-desk</b> (reads <code>AGENTS.md</code> automatically).</p><p>If asked whether you trust this folder, say yes so the built-in legal verification scripts can run smoothly.</p></div>
+      <div class="window" aria-hidden="true">
+        <div class="bar"><span>Chat</span><span class="here">Code</span></div>
+        <div class="body"><div class="row"><span class="here">Open a folder</span> armlaw-desk</div><div class="row">Runs on <span class="here">Local</span></div></div>
+      </div></div></li>
+    <li><div><h3>Pick your practice preset or custom watch list</h3><p>By default, ArmLawDesk tracks all firm practices so one person can generate one morning brief for everyone (filterable by practice in <b>work/index.html</b>). You can also switch to a practice preset or customize in Armenian or English.</p>
+      <div class="prompt"><code id="p1">Switch to the Tax watch preset, and also follow the Law on Procurement</code><span class="copy"><button type="button" data-copy="p1">Copy</button><span class="tip" role="status"></span></span></div></div></li>
+    <li><div><h3>Read today’s brief or run a fresh one</h3><p>If a colleague already ran today’s firm brief, open <a href="work/index.html">work/index.html</a> and pick your practice at the top. Otherwise run <code>/today</code> (takes a few minutes while you do other work).</p>
+      <div class="prompt"><code id="p2">/today</code><span class="copy"><button type="button" data-copy="p2">Copy</button><span class="tip" role="status"></span></span></div></div></li>
+  </ol>
+</div></section>
+
+<section id="ask" class="tint"><div class="wrap">
+  <h2>Everything ArmLawDesk can do</h2>
+  <p class="intro">Six commands do the big jobs. For everything else, just write what you want. Copy a line, change the details, and paste it into chat.</p>
+  <h3>Six commands</h3>
+  <div class="cards">
+    <article class="card">
+      <h4><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><code>/today</code> <span>What is new for the firm or my practice?</span></h4>
+      <p>A morning brief from 8 official sites tagged by practice: what to act on, what is worth knowing, and what was left out and why. Starts with any approved documents that need a new look.</p>
+      <footer class="prompt"><code id="c1">/today</code><span class="copy"><button type="button" data-copy="c1">Copy</button><span class="tip" role="status"></span></span></footer>
+    </article>
+    <article class="card">
+      <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-4-4M20 16H6l4 4"/></svg><code>/change</code> <span>What exactly changed in this act?</span></h4>
+      <p>A report with a before-and-after table, transitional rules, an interactive browser redline, and a duties table showing who must do what by when.</p>
+      <footer class="prompt"><code id="c2">/change Government decree N 1834-Ն of 17 December 2026</code><span class="copy"><button type="button" data-copy="c2">Copy</button><span class="tip" role="status"></span></span></footer>
+    </article>
+    <article class="card">
+      <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><code>/alert</code> <span>Can I tell clients about it?</span></h4>
+      <p>A one-page client alert built from a checked /change report, in Armenian or English. You review and send it, never ArmLawDesk.</p>
+      <footer class="prompt"><code id="c3">/alert the report on decree N 1834-Ն, in English</code><span class="copy"><button type="button" data-copy="c3">Copy</button><span class="tip" role="status"></span></span></footer>
+    </article>
+    <article class="card">
+      <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6zM14 2v5h5M9 12h7M9 16h7"/></svg><code>/memo</code> <span>What is the answer to my question?</span></h4>
+      <p>A memo of up to 2 pages ordered by Armenia’s hierarchy of norms, with counter-arguments, Court of Cassation lookup, and an audit of what was searched.</p>
+      <footer class="prompt"><code id="c4">/memo Which rules for procurement coordinators change on 1 January 2027?</code><span class="copy"><button type="button" data-copy="c4">Copy</button><span class="tip" role="status"></span></span></footer>
+    </article>
+    <article class="card">
+      <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13H10l-5 4v-4H3z"/></svg><code>/comment</code> <span>Can you help me comment on a draft?</span></h4>
+      <p>Formal comments in Armenian on an open e-Draft bill, with exact proposed legislative wording. You choose the points and file them.</p>
+      <footer class="prompt"><code id="c5">/comment https://www.e-draft.am/projects/11195</code><span class="copy"><button type="button" data-copy="c5">Copy</button><span class="tip" role="status"></span></span></footer>
+    </article>
+    <article class="card">
+      <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v7c0 5-4 8-8 10-4-2-8-5-8-10V5zM8 12l3 3 5-6"/></svg><code>/verify</code> <span>Is our old text still right?</span></h4>
+      <p>Audits each statement as right, wrong, outdated, soon changing, or not found against today’s law. Strip client names and TINs first.</p>
+      <footer class="prompt"><code id="c6">/verify [paste the old text here]</code><span class="copy"><button type="button" data-copy="c6">Copy</button><span class="tip" role="status"></span></span></footer>
+    </article>
+  </div>
+  <h3>How they fit together</h3>
+  <ol class="flow"><li><code>/today</code> shows a new act</li><li><code>/change</code> shows what it changed</li><li><code>/alert</code> writes the client note</li><li>You check it and approve it</li><li><code>/today</code> warns you if the law changes later</li></ol>
+  <h3>No command needed: just write it</h3>
+  <ul class="say">
+    <li><div><h4>Choose what you follow</h4><p>Pick a preset from <b>watch-presets</b> (Corporate, Tax, Banking, Disputes, Labour &amp; Immigration, Energy/Procurement/IT, or Full-Service) or name specific acts.</p></div><div class="prompt"><code id="c7">Follow the Law on Procurement</code><span class="copy"><button type="button" data-copy="c7">Copy</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>See the official words</h4><p>Every mark like S3 has the exact text behind it.</p></div><div class="prompt"><code id="c8">Show me the paragraph behind S3</code><span class="copy"><button type="button" data-copy="c8">Copy</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Approve a document</h4><p>Each <code>/today</code> then reads the pages it quotes again, and warns you if the words or the period in force changed. A new act that does not change a quoted one is not noticed this way.</p></div><div class="prompt"><code id="c9">I approve this memo. My name is [your name]</code><span class="copy"><button type="button" data-copy="c9">Copy</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Look at approved documents again</h4><p>You do not have to wait for the next brief.</p></div><div class="prompt"><code id="c10">Which approved documents need a new look?</code><span class="copy"><button type="button" data-copy="c10">Copy</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Search or add a court ruling</h4><p><code>/memo</code> checks saved rulings and runs a single-question search on <code>cassationcourt.am</code> when permitted. You can also put any ruling PDF or Word file in <b>inbox</b>.</p></div><div class="prompt"><code id="c11">Read the ruling in inbox and use it in the memo</code><span class="copy"><button type="button" data-copy="c11">Copy</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Find an act</h4><p>By number and date, on ARLIS.</p></div><div class="prompt"><code id="c12">Find decree N 353-Ն of 29 March 2018</code><span class="copy"><button type="button" data-copy="c12">Copy</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Compare two versions</h4><p>You get a redline to open in your browser. Search it, filter it (added, removed, numbers and dates), or read both texts side by side.</p></div><div class="prompt"><code id="c13">Compare decree N 759-Ն before and after 7 April 2018</code><span class="copy"><button type="button" data-copy="c13">Copy</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Check whether a page changed</h4><p>ArmLawDesk saves the page, and compares it when you ask again.</p></div><div class="prompt"><code id="c14">Save this page, and tell me if it changed since last time: https://www.e-draft.am/projects/11195/about</code><span class="copy"><button type="button" data-copy="c14">Copy</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Ask for a Word file (.docx)</h4><p>By default ArmLawDesk keeps outputs fast and interactive in HTML and Markdown. Ask whenever you need a Word file with formal statutory footnotes.</p></div><div class="prompt"><code id="c15">Export this report as a Word file</code><span class="copy"><button type="button" data-copy="c15">Copy</button><span class="tip" role="status"></span></span></div></li>
+  </ul>
+  <h3>After any answer you can say</h3>
+  <div class="chips"><span class="copy"><button type="button">What is the weakest point?</button><span class="tip" role="status"></span></span>
+  <span class="copy"><button type="button">Who has to do something, and by when?</button><span class="tip" role="status"></span></span>
+  <span class="copy"><button type="button">Explain it more simply</button><span class="tip" role="status"></span></span>
+  <span class="copy"><button type="button">Make it half as long</button><span class="tip" role="status"></span></span>
+  <span class="copy"><button type="button">Write it in Armenian</button><span class="tip" role="status"></span></span>
+  <span class="copy"><button type="button">Why did you leave out #14?</button><span class="tip" role="status"></span></span></div>
+  <div class="box good has"><h3>What every finished document has</h3><ul><li>Interactive browser views (<a href="work/index.html">morning briefs</a> filterable by practice, and <a href="work/redline.html">redlines</a> with search and switcher), plus Word <code>.docx</code> files with formal Armenian/English statutory footnotes (<code>հոդված / մաս / կետ</code>) on request</li><li>“Law as of”, the exact date for which the law is stated</li><li>The exact official words behind every statement, checked in <b>work</b> against saved official files in <b>library</b></li><li>An independent second-reader lawyer agent that challenged every claim against surrounding paragraphs, exceptions, and transitional rules</li></ul></div>
+  <p style="margin-top:1.5rem">Once you run <code>/today</code> or <code>/change</code>, open <a href="work/index.html">your interactive morning briefs</a> or <a href="work/redline.html">your redlines</a> directly in the browser.</p>
+</div></section>
+
+<section id="talk"><div class="wrap">
+  <h2>Talk to it like a colleague</h2>
+  <p class="intro">You do not have to get the question right the first time. Ask again, correct it, or tell it to stop.</p>
+  <figure class="chat">
+    <div class="you"><p>/today</p></div>
+    <div class="px"><p>Five things need you. One of them: the Central Bank set its policy rate at 7.25%. <button type="button" class="source" aria-expanded="true" aria-controls="q2" aria-label="Show the official words of source S1">S1</button></p><div class="quote" id="q2"><p lang="hy">«Հայաստանի Հանրապետության կենտրոնական բանկի քաղաքականության տոկոսադրույքը սահմանել <mark>7.25%</mark>»</p><p>Central Bank decision 324-Լ of 15 December 2026, point 1. <a href="https://www.cba.am/hy/Board-decisions/11027/">cba.am</a></p></div></div>
+    <div class="you"><p>From which day?</p></div>
+    <div class="px"><p>From 18 December 2026. I worked this out: the decision was published on 17 December and applies from the next day. Please check the date of publication.</p></div>
+    <div class="you"><p>Good. Stop following construction.</p></div>
+    <div class="px"><p>Done. Construction is off your watch list.</p></div>
+    <figcaption>An example from a sample run, with the conversation shortened.</figcaption>
+  </figure>
+</div></section>
+
+<section id="trust" class="tint"><div class="wrap">
+  <h2>How far can you trust it?</h2>
+  <p class="intro">Statements about the law carry a mark like S1. Behind it are the exact official words. No mark means no proof, so ask for one. Finished documents go through the code checks below; quick chat replies do not. If a quote, number, or privacy check fails, the document is blocked.</p>
+  <div class="two">
+    <div class="box good"><h3>ArmLawDesk has checked</h3><ul><li>The quoted words exist verbatim in the saved official text.</li><li>Every number and date appears in the quote cited on that same line.</li><li>Every ARLIS act is in force on “Law as of”, or marked as an earlier or future version—and bare-number future points like <code>25)</code> (text not yet shown by ARLIS) cannot be silently overlooked.</li><li>Client-confidentiality guard: 8-digit <code>ՀՎՀՀ</code> TINs, <code>«…» ՍՊԸ/ՓԲԸ</code> client company names, IDs, emails, and phone numbers not from cited public texts are refused.</li><li>Every new document on the watched lists is accounted for in the brief, and any failed site is named.</li><li>A second-reader agent audited the legal meaning twice.</li></ul></div>
+    <div class="box" style="background:var(--paper)"><h3>You check</h3><ul><li>Does the rule really mean that? Open the official link.</li><li><span class="tag">Law as of:</span> is the day for which the law is stated. Is it the right day for your question?</li><li><span class="tag">not searched:</span> in a memo names what nobody looked for.</li><li><span class="tag">View:</span> is an opinion.</li><li><span class="tag">Open:</span> is not settled.</li><li><span class="tag">{calc: …}</span> is a date or sum worked out by arithmetic.</li><li><span class="tag">read by eye</span> means a scanned PDF. Compare the quote with it.</li></ul></div>
+  </div>
+  <h2 style="margin-top:3.5rem">Keep clients out of it</h2>
+  <p class="intro">ArmLawDesk is for public law only (Advocate secrecy). Never type or save client names, TINs (<code>ՀՎՀՀ</code>), matter details or client documents.</p>
+  <div class="two">
+    <div class="box bad"><h3>Do not write</h3><p>“Our client, «Ալֆա» ՍՊԸ (ՀՎՀՀ 01234567), got a letter from the Central Bank about…”</p></div>
+    <div class="box good"><h3>Write</h3><p>“Which duties does a bank or borrower have when the Central Bank asks for information?”</p></div>
+  </div>
+</div></section>
+
+<section id="help" class="tint"><div class="wrap help">
+  <h2>If something goes wrong</h2>
+  <details><summary>It asks for permission</summary><div class="in"><p>Saving an official text, or writing in the folders <b>work</b> and <b>library</b>, is normal. If you do not understand a request, say no and ask why it needs it.</p></div></details>
+  <details><summary>A site is marked FAILED</summary><div class="in"><p>Open that site yourself today, and try <code>/today</code> again later.</p></div></details>
+  <details><summary>An answer looks wrong</summary><div class="in"><p>Write: “Show me the paragraph, and the ones around it.” If it is wrong, report it to the person who set up ArmLawDesk.</p></div></details>
+  <details><summary>It takes too long</summary><div class="in"><p>A full brief across 8 sites can take several minutes. You can scope it to one practice: <code>/today Banking</code>. The remaining items wait for the next full brief.</p></div></details>
+  <details><summary>I cannot find my document</summary><div class="in"><p>Interactive briefs are at <b>work/index.html</b>, redlines at <b>work/redline.html</b>, checked Markdown reports in <b>work/</b> (plus Word <code>.docx</code> files when requested), and saved official texts in <b>library/</b>.</p></div></details>
+  <details><summary>Which sites does it read?</summary><div class="in"><p>Watched by <code>/today</code>: ARLIS, e-Draft, government decrees (<code>e-gov.am</code>), State Revenue Committee (<code>src.am</code>), Central Bank (<code>cba.am</code>), PSRC (<code>psrc.am</code>), Competition Commission (<code>competition.am</code>), and Constitutional Court (<code>concourt.am</code>). For <code>/memo</code>, it can also run a single-question lookup on <code>cassationcourt.am</code> (when permitted by <code>robots.txt</code>) or read PDF/Word rulings you drop in <b>inbox</b>. It does not watch the National Assembly or Ministry of Finance.</p></div></details>
+  <details><summary>For the person who sets it up (once, on Mac or Windows)</summary><div class="in">
+    <p><b>On a Mac (Terminal):</b> install Python and Poppler (so PDFs are read as text instead of scanned by eye), then run the offline self-test:</p>
+    <div class="prompt"><code id="p11">xcode-select --install</code><span class="copy"><button type="button" data-copy="p11">Copy</button><span class="tip" role="status"></span></span></div>
+    <div class="prompt"><code id="p12">brew install poppler</code><span class="copy"><button type="button" data-copy="p12">Copy</button><span class="tip" role="status"></span></span></div>
+    <div class="prompt"><code id="p13">python3 tools/selftest.py</code><span class="copy"><button type="button" data-copy="p13">Copy</button><span class="tip" role="status"></span></span></div>
+    <p><b>On Windows (PowerShell or Command Prompt):</b> install Python 3 and Poppler with <code>winget</code>, restart the terminal, and run the offline self-test:</p>
+    <div class="prompt"><code id="p14">winget install Python.Python.3.12</code><span class="copy"><button type="button" data-copy="p14">Copy</button><span class="tip" role="status"></span></span></div>
+    <div class="prompt"><code id="p15">winget install oschwartz10612.Poppler</code><span class="copy"><button type="button" data-copy="p15">Copy</button><span class="tip" role="status"></span></span></div>
+    <div class="prompt"><code id="p16">python tools/selftest.py</code><span class="copy"><button type="button" data-copy="p16">Copy</button><span class="tip" role="status"></span></span></div>
+    <p>Both should print “selftest passed”. Place the firm’s blank Word letterhead at <code>template/firm.docx</code> when ready. To update later from GitHub without touching local memos or <code>library/</code>, double-click <b>update.command</b> (Mac) or <b>update.bat</b> (Windows). On Claude Team and Enterprise plans, content is not used for training by default; on individual Pro or Max plans, switch model training off in Privacy settings first.</p>
+  </div></details>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <p lang="hy">Սույն ամփոփումն ու տեքստային համեմատությունը կրում են բացառապես տեղեկատվական բնույթ և չեն հանդիսանում իրավաբանական խորհրդատվություն։ Պարտադիր ստուգեք պաշտոնական հրապարակումը։</p>
+  <p lang="en">This summary and redline comparison are provided for informational purposes only and do not constitute legal advice. Always verify against the official published source.</p>
+</div></footer>
+</body>
+</html>

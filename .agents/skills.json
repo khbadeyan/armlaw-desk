@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "path": ".claude/skills",
+      "include_only": [
+        "today",
+        "change",
+        "memo",
+        "comment",
+        "alert",
+        "verify"
+      ]
+    }
+  ]
+}

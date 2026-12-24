@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Սկսեք աշխատել ArmLawDesk-ով</title>
+<link rel="stylesheet" href="guide/start.css">
+<script src="guide/start.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <span class="mark">ArmLawDesk</span>
+  <nav aria-label="Այս էջում"><a href="#start">Սկիզբ</a><a href="#ask">Ի՞նչ կարող է անել</a><a href="#trust">Վստահե՞լ</a><a href="#help">Օգնություն</a></nav>
+  <a class="lang" href="START.html" lang="en" hreflang="en">English</a>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Ի՞նչ է փոխվել օրենքում։ Հարցրեք և տեսեք պաշտոնական տեքստը։</h1>
+    <p class="lead">ArmLawDesk-ը թղթապանակ է, որը բացում եք Claude Desktop-ում կամ Antigravity-ում՝ Mac կամ Windows համակարգչով։ Այն կարդում է ՀՀ պաշտոնական կայքերը, դասակարգում փոփոխություններն ըստ Ձեր ոլորտի և կազմում ստուգված տեղեկանքներ ու համեմատություններ։ Դուք ստուգում եք և ստորագրում։</p>
+    <div class="actions"><a class="go main" href="#start">Սկսել 3 քայլով</a><a class="go" href="#ask">Տեսնել բոլոր հնարավորությունները</a></div>
+  </div>
+  <figure class="chat">
+    <div class="you">/today</div>
+    <div class="px"><p>Դասակարգեցի 123 նոր փաստաթուղթ։ Նախ ուշադրություն դարձրեք սրանց.</p><ul><li><b>2026 թ. դեկտեմբերի 27</b>Ուժի մեջ են մտնում կրիտիկական տեղեկատվական ենթակառուցվածքների չափանիշները</li><li><b>2026 թ. դեկտեմբերի 30</b>Ավարտվում է կիբեռանվտանգության կամավոր պարտավորությունների մասին նախագծի քննարկումը</li><li><b>2027 թ. հունվարի 1</b>Գնումների հայտարարությունները տեղափոխվում են միասնական հարթակ</li></ul></div>
+    <div class="px"><p>Կենտրոնական բանկը քաղաքականության տոկոսադրույքը սահմանել է 7.25%։ <button type="button" class="source" aria-expanded="true" aria-controls="q1" aria-label="Ցույց տալ պաշտոնական տեքստը՝ աղբյուր S1">S1</button></p><div class="quote" id="q1"><p lang="hy">«Հայաստանի Հանրապետության կենտրոնական բանկի քաղաքականության տոկոսադրույքը սահմանել <mark>7.25%</mark>»</p><p>ԿԲ խորհրդի 2026 թ. դեկտեմբերի 15-ի թիվ 324-Լ որոշում, 1-ին կետ։ <a href="https://www.cba.am/hy/Board-decisions/11027/">cba.am</a></p></div></div>
+    <figcaption>2026 թ. դեկտեմբերի 19-ի փորձնական օրինակից, կրճատված։ Այստեղ կարող եք սեղմել S1-ը։ Զրույցում գրեք՝ «Ցույց տուր S1-ի տեքստը»։</figcaption>
+  </figure>
+</div></div>
+
+<section id="start"><div class="wrap">
+  <h2>Սկսեք 3 քայլով</h2>
+  <p class="intro">Ծրագրավորման գիտելիքներ պետք չեն։ Նախ ճշտեք՝ արդյոք ArmLawDesk-ն արդեն տեղադրված է այս համակարգչում։ Գրեք հաղորդագրության դաշտում և սեղմեք Enter։</p>
+  <ol class="steps">
+    <li><div class="with-window"><div><h3>Բացեք թղթապանակը Claude Desktop-ում, Antigravity-ում կամ Codex-ում</h3><p><b>Claude Desktop (Mac կամ Windows).</b> մուտք գործեք գրասենյակի հաշվով, ընտրեք <b>Code</b>, սեղմեք <b>Open a folder</b>, նշեք <b>armlaw-desk</b> թղթապանակը և <b>Runs on</b> դաշտում ընտրեք <b>Local</b>։ <b>Տերմինալով.</b> կրկնակի սեղմեք <b>claude-code-mode.command</b> (Mac) կամ <b>claude-code-mode.bat</b> (Windows)։ <b>Antigravity.</b> բացեք <b>armlaw-desk</b> և ընտրեք <b>armlaw-desk</b> գործակալը։ <b>Codex (App կամ CLI).</b> բացեք <b>armlaw-desk</b>-ը (ավտոմատ կարդում է <code>AGENTS.md</code>-ն)։</p><p>Եթե հարցնի՝ արդյոք վստահում եք այս թղթապանակին, պատասխանեք «այո», որպեսզի ստուգման ներկառուցված ծրագրերն աշխատեն առանց ընդհատումների։</p></div>
+      <div class="window" aria-hidden="true">
+        <div class="bar"><span>Chat</span><span class="here">Code</span></div>
+        <div class="body"><div class="row"><span class="here">Open a folder</span> armlaw-desk</div><div class="row">Runs on <span class="here">Local</span></div></div>
+      </div></div></li>
+    <li><div><h3>Ընտրեք Ձեր ոլորտի ձևանմուշը կամ ցանկը</h3><p>Լռելյայն ArmLawDesk-ը հետևում է գրասենյակի բոլոր ոլորտներին, որպեսզի առավոտյան մեկ ընդհանուր ամփոփումը ծառայի բոլորին (զտվում է ըստ ոլորտի՝ <b>work/index.html</b>-ում)։ Կարող եք նաև ընտրել մեկ ոլորտի ձևանմուշ՝ հայերեն կամ անգլերեն։</p>
+      <div class="prompt"><code id="p1">Անցիր հարկային ոլորտի ցանկին և հետևիր նաև «Գնումների մասին» օրենքին</code><span class="copy"><button type="button" data-copy="p1">Պատճենել</button><span class="tip" role="status"></span></span></div></div></li>
+    <li><div><h3>Բացեք այսօրվա ամփոփումը կամ գործարկեք նորը</h3><p>Եթե գործընկերն արդեն պատրաստել է այսօրվա ընդհանուր ամփոփումը, բացեք <a href="work/index.html">work/index.html</a> էջը և վերևում ընտրեք Ձեր ոլորտը։ Հակառակ դեպքում գրեք <code>/today</code> (տևում է մի քանի րոպե)։</p>
+      <div class="prompt"><code id="p2">/today</code><span class="copy"><button type="button" data-copy="p2">Պատճենել</button><span class="tip" role="status"></span></span></div></div></li>
+  </ol>
+</div></section>
+
+<section id="ask" class="tint"><div class="wrap">
+  <h2>Այն ամենը, ինչ կարող է անել ArmLawDesk-ը</h2>
+  <p class="intro">Մեծ գործերի համար կա վեց հրաման։ Մնացածի համար պարզապես գրեք, թե ինչ եք ուզում։ Պատճենեք տողը, փոխեք մանրամասները և տեղադրեք զրույցում։</p>
+  <h3>Վեց հրաման</h3>
+  <div class="cards">
+    <article class="card">
+      <h4><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><code>/today</code> <span>Ի՞նչ նորություն կա գրասենյակի կամ իմ ոլորտի համար</span></h4>
+      <p>Առավոտյան ամփոփում 8 պաշտոնական կայքից՝ նշված ոլորտներով. ինչի առնչությամբ է պետք քայլեր ձեռնարկել, ինչն արժե իմանալ, ինչն է դուրս թողնվել և ինչու։ Սկզբում ստուգվում են Ձեր հաստատած փաստաթղթերը։</p>
+      <footer class="prompt"><code id="c1">/today</code><span class="copy"><button type="button" data-copy="c1">Պատճենել</button><span class="tip" role="status"></span></span></footer>
+    </article>
+    <article class="card">
+      <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-4-4M20 16H6l4 4"/></svg><code>/change</code> <span>Կոնկրետ ի՞նչ է փոխվել այս ակտում</span></h4>
+      <p>Զեկույց՝ նախկին և նոր խմբագրությունների աղյուսակով, անցումային դրույթներով, ինտերակտիվ համեմատությամբ և պարտականությունների աղյուսակով (ով ինչ պետք է անի և մինչև երբ)։</p>
+      <footer class="prompt"><code id="c2">/change ՀՀ կառավարության 2026 թվականի դեկտեմբերի 17-ի N 1834-Ն որոշումը</code><span class="copy"><button type="button" data-copy="c2">Պատճենել</button><span class="tip" role="status"></span></span></footer>
+    </article>
+    <article class="card">
+      <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><code>/alert</code> <span>Կարո՞ղ եմ սրա մասին գրել հաճախորդներին</span></h4>
+      <p>Մեկ էջանոց հաճախորդի ծանուցում՝ ստուգված /change զեկույցի հիման վրա, հայերեն կամ անգլերեն։ Ստուգում և ուղարկում եք Դուք, ոչ թե ArmLawDesk-ը։</p>
+      <footer class="prompt"><code id="c3">/alert N 1834-Ն որոշման զեկույցը, հայերեն</code><span class="copy"><button type="button" data-copy="c3">Պատճենել</button><span class="tip" role="status"></span></span></footer>
+    </article>
+    <article class="card">
+      <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6zM14 2v5h5M9 12h7M9 16h7"/></svg><code>/memo</code> <span>Ո՞րն է իմ հարցի պատասխանը</span></h4>
+      <p>Մինչև 2 էջ ծավալով իրավական եզրակացություն՝ ըստ նորմատիվ ակտերի աստիճանակարգության, հակափաստարկներով, Վճռաբեկ դատարանի որոնմամբ և որոնված աղբյուրների ցանկով։</p>
+      <footer class="prompt"><code id="c4">/memo Գնումների համակարգողների համար ի՞նչ կանոններ են փոխվում 2027 թվականի հունվարի 1-ից</code><span class="copy"><button type="button" data-copy="c4">Պատճենել</button><span class="tip" role="status"></span></span></footer>
+    </article>
+    <article class="card">
+      <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13H10l-5 4v-4H3z"/></svg><code>/comment</code> <span>Կօգնե՞ս կարծիք գրել նախագծի վերաբերյալ</span></h4>
+      <p>Պաշտոնական առաջարկություններ և առարկություններ հայերեն՝ e-Draft նախագծի վերաբերյալ, օրենսդրական առաջարկվող խմբագրությամբ։ Կետերն ընտրում և ներկայացնում եք Դուք։</p>
+      <footer class="prompt"><code id="c5">/comment https://www.e-draft.am/projects/11195</code><span class="copy"><button type="button" data-copy="c5">Պատճենել</button><span class="tip" role="status"></span></span></footer>
+    </article>
+    <article class="card">
+      <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v7c0 5-4 8-8 10-4-2-8-5-8-10V5zM8 12l3 3 5-6"/></svg><code>/verify</code> <span>Մեր հին տեքստը դեռ ճի՞շտ է</span></h4>
+      <p>Յուրաքանչյուր պնդում համեմատվում է այսօր գործող օրենքի հետ և նշվում որպես ճիշտ, սխալ, հնացած, շուտով փոփոխվող կամ չգտնված։ Նախ հանեք հաճախորդների անուններն ու ՀՎՀՀ-ները։</p>
+      <footer class="prompt"><code id="c6">/verify [այստեղ տեղադրեք հին տեքստը]</code><span class="copy"><button type="button" data-copy="c6">Պատճենել</button><span class="tip" role="status"></span></span></footer>
+    </article>
+  </div>
+  <h3>Ինչպես են դրանք կապված</h3>
+  <ol class="flow"><li><code>/today</code>-ը ցույց է տալիս նոր ակտը</li><li><code>/change</code>-ը ցույց է տալիս, թե ինչ է այն փոխել</li><li><code>/alert</code>-ը գրում է հաճախորդների համար նամակը</li><li>Դուք ստուգում և հաստատում եք</li><li><code>/today</code>-ը զգուշացնում է, եթե օրենքը հետո փոխվի</li></ol>
+  <h3>Հրաման պետք չէ, պարզապես գրեք</h3>
+  <ul class="say">
+    <li><div><h4>Ընտրել, թե ինչին հետևել</h4><p>Ընտրեք պատրաստի ցանկ <b>watch-presets</b> թղթապանակից (Կորպորատիվ, Հարկային, Բանկային, Դատական վեճեր, Աշխատանքային և միգրացիա, Էներգետիկա/Գնումներ/ՏՏ, կամ Ընդհանուր) կամ նշեք առանձին ակտեր։</p></div><div class="prompt"><code id="c7">Հետևիր «Գնումների մասին» օրենքին</code><span class="copy"><button type="button" data-copy="c7">Պատճենել</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Տեսնել պաշտոնական տեքստը</h4><p>S3-ի նման յուրաքանչյուր նշանի հետևում բառացի տեքստն է։</p></div><div class="prompt"><code id="c8">Ցույց տուր S3-ի պարբերությունը</code><span class="copy"><button type="button" data-copy="c8">Պատճենել</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Հաստատել փաստաթուղթը</h4><p>Դրանից հետո <code>/today</code>-ն ամեն անգամ նորից կարդում է մեջբերված էջերը և զգուշացնում, եթե փոխվել են բառերը կամ ակտի գործողության ժամկետը։ Նոր ակտը, որը մեջբերված ակտը չի փոխում, այս կերպ չի նկատվում։</p></div><div class="prompt"><code id="c9">Հաստատում եմ այս տեղեկանքը։ Իմ անունն է՝ [անուն, ազգանուն]</code><span class="copy"><button type="button" data-copy="c9">Պատճենել</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Նորից նայել հաստատված փաստաթղթերը</h4><p>Պարտադիր չէ սպասել հաջորդ ամփոփմանը։</p></div><div class="prompt"><code id="c10">Հաստատված ո՞ր փաստաթղթերը պետք է նորից նայել</code><span class="copy"><button type="button" data-copy="c10">Պատճենել</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Որոնել կամ ավելացնել դատական ակտ</h4><p><code>/memo</code>-ն ստուգում է պահված ակտերը և մեկ հարցով որոնում կատարում <code>cassationcourt.am</code>-ում (երբ կայքի կանոնները թույլ են տալիս)։ Կարող եք նաև PDF կամ Word դատական ակտ դնել <b>inbox</b> թղթապանակում։</p></div><div class="prompt"><code id="c11">Կարդա inbox-ի դատական ակտը և օգտագործիր տեղեկանքում</code><span class="copy"><button type="button" data-copy="c11">Պատճենել</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Գտնել ակտը</h4><p>Ըստ համարի և ամսաթվի, ARLIS-ում։</p></div><div class="prompt"><code id="c12">Գտիր 2018 թվականի մարտի 29-ի N 353-Ն որոշումը</code><span class="copy"><button type="button" data-copy="c12">Պատճենել</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Համեմատել երկու խմբագրություն</h4><p>Ստանում եք նշված փոփոխություններով տեքստ, որը բացվում է դիտարկիչում։ Կարող եք որոնել, զտել (ավելացված, հանված, թվեր և ամսաթվեր) կամ երկու տեքստը կարդալ կողք կողքի։</p></div><div class="prompt"><code id="c13">Համեմատիր N 759-Ն որոշումը 2018 թվականի ապրիլի 7-ից առաջ և հետո</code><span class="copy"><button type="button" data-copy="c13">Պատճենել</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Ստուգել՝ արդյոք էջը փոխվել է</h4><p>ArmLawDesk-ը պահում է էջը և համեմատում, երբ նորից հարցնում եք։</p></div><div class="prompt"><code id="c14">Պահիր այս էջը և ասա՝ արդյոք այն փոխվել է նախորդ անգամից հետո. https://www.e-draft.am/projects/11195/about</code><span class="copy"><button type="button" data-copy="c14">Պատճենել</button><span class="tip" role="status"></span></span></div></li>
+    <li><div><h4>Ստանալ Word ֆայլ (.docx)</h4><p>Լռելյայն արդյունքները պահվում են արագ և հարմար HTML ու Markdown ձևաչափերով։ Պահանջեք Word ֆայլ, երբ անհրաժեշտ են տողատակի պաշտոնական հղումներ։</p></div><div class="prompt"><code id="c15">Արտահանիր այս զեկույցը որպես Word ֆայլ</code><span class="copy"><button type="button" data-copy="c15">Պատճենել</button><span class="tip" role="status"></span></span></div></li>
+  </ul>
+  <h3>Ցանկացած պատասխանից հետո կարող եք ասել</h3>
+  <div class="chips"><span class="copy"><button type="button">Ո՞րն է ամենաթույլ կետը</button><span class="tip" role="status"></span></span>
+  <span class="copy"><button type="button">Ո՞վ ի՞նչ պետք է անի և մինչև ե՞րբ</button><span class="tip" role="status"></span></span>
+  <span class="copy"><button type="button">Ավելի պարզ բացատրիր</button><span class="tip" role="status"></span></span>
+  <span class="copy"><button type="button">Կրճատիր կիսով չափ</button><span class="tip" role="status"></span></span>
+  <span class="copy"><button type="button">Գրիր անգլերեն</button><span class="tip" role="status"></span></span>
+  <span class="copy"><button type="button">Ինչո՞ւ ես դուրս թողել #14-ը</button><span class="tip" role="status"></span></span></div>
+  <div class="box good has"><h3>Ի՞նչ ունի յուրաքանչյուր պատրաստի փաստաթուղթ</h3><ul><li>Ինտերակտիվ դիտում դիտարկիչում (<a href="work/index.html">առավոտյան ամփոփումներ</a>՝ զտվող ըստ ոլորտի, և <a href="work/redline.html">փոփոխությունների համեմատություններ</a>), ինչպես նաև Word <code>.docx</code> ֆայլ՝ պաշտոնական տողատակի հղումներով (<code>հոդված / մաս / կետ</code>)՝ ըստ պահանջի</li><li>«Օրենսդրության դրությունը»՝ հստակ օրը, որի դրությամբ ներկայացված է օրենքը</li><li>Յուրաքանչյուր պնդման պաշտոնական բառացի տեքստը՝ ստուգված <b>library</b> թղթապանակի պահված ակտերի նկատմամբ</li><li>Երկրորդ անկախ ստուգող գործակալ (second-reader), որը երկու անգամ ստուգել է իմաստը, բացառությունները և անցումային դրույթները</li></ul></div>
+  <p style="margin-top:1.5rem"><code>/today</code> կամ <code>/change</code> գործարկելուց հետո բացեք <a href="work/index.html">առավոտյան ամփոփումները</a> կամ <a href="work/redline.html">փոփոխությունների համեմատությունները</a> անմիջապես դիտարկիչում։</p>
+</div></section>
+
+<section id="talk"><div class="wrap">
+  <h2>Խոսեք այնպես, ինչպես գործընկերոջ հետ</h2>
+  <p class="intro">Պարտադիր չէ միանգամից ճիշտ ձևակերպել հարցը։ Կրկին հարցրեք, ուղղեք կամ ասեք, որ կանգ առնի։</p>
+  <figure class="chat">
+    <div class="you"><p>/today</p></div>
+    <div class="px"><p>Հինգ հարց պահանջում է Ձեր ուշադրությունը։ Դրանցից մեկը հետևյալն է. Կենտրոնական բանկը քաղաքականության տոկոսադրույքը սահմանել է 7.25%։ <button type="button" class="source" aria-expanded="true" aria-controls="q2" aria-label="Ցույց տալ պաշտոնական տեքստը՝ աղբյուր S1">S1</button></p><div class="quote" id="q2"><p lang="hy">«Հայաստանի Հանրապետության կենտրոնական բանկի քաղաքականության տոկոսադրույքը սահմանել <mark>7.25%</mark>»</p><p>ԿԲ խորհրդի 2026 թ. դեկտեմբերի 15-ի թիվ 324-Լ որոշում, 1-ին կետ։ <a href="https://www.cba.am/hy/Board-decisions/11027/">cba.am</a></p></div></div>
+    <div class="you"><p>Ո՞ր օրվանից</p></div>
+    <div class="px"><p>2026 թ. դեկտեմբերի 18-ից։ Սա իմ հաշվարկն է. որոշումը հրապարակվել է դեկտեմբերի 17-ին և գործում է հաջորդ օրվանից։ Խնդրում եմ ստուգել հրապարակման օրը։</p></div>
+    <div class="you"><p>Լավ։ Այլևս մի հետևիր շինարարությանը։</p></div>
+    <div class="px"><p>Արված է։ Շինարարությունը հանված է Ձեր ցանկից։</p></div>
+    <figcaption>Փորձնական օրինակ, խոսակցությունը կրճատված է։</figcaption>
+  </figure>
+</div></section>
+
+<section id="trust" class="tint"><div class="wrap">
+  <h2>Որքա՞ն կարելի է վստահել</h2>
+  <p class="intro">Օրենքի մասին պնդումներն ունեն S1-ի նման նշան։ Այդ նշանի ներքո բերված է պաշտոնական տեքստը՝ բառացի։ Եթե նշան չկա, ապացույց էլ չկա, ուստի պահանջեք այն։ Ստորև նշված ծրագրային ստուգումներն անցնում են պատրաստի փաստաթղթերը, ոչ թե զրույցի արագ պատասխանները։ Եթե մեջբերումը, թիվը կամ գաղտնիության ստուգումը չի անցնում, փաստաթուղթը մերժվում է։</p>
+  <div class="two">
+    <div class="box good"><h3>ArmLawDesk-ը ստուգել է</h3><ul><li>Մեջբերված բառերը բառացի կան պահված պաշտոնական տեքստում։</li><li>Յուրաքանչյուր թիվ և ամսաթիվ կա նույն տողում նշված մեջբերման մեջ։</li><li>ARLIS-ից մեջբերված ակտը գործում է «Օրենսդրության դրությունը» օրը կամ նշված է որպես նախկին/ապագա խմբագրություն, իսկ միայն համարով ապագա կետերը (օր.՝ <code>25)</code>) չեն կարող աննկատ մնալ։</li><li>Փաստաբանական գաղտնիքի պաշտպանություն. 8-նիշ <code>ՀՎՀՀ</code>-ները, <code>«…» ՍՊԸ/ՓԲԸ</code> հաճախորդների անվանումները, անձնագրային տվյալները, էլ. հասցեներն ու հեռախոսահամարները, որոնք պաշտոնական ակտից չեն, արգելափակվում են։</li><li>Դիտարկվող ցանկերի յուրաքանչյուր նոր փաստաթուղթ հաշվառված է ամփոփման մեջ, իսկ չբացված կայքը՝ նշված։</li><li>Երկրորդ ստուգող գործակալը երկու անգամ վերընթերցել է իրավական իմաստը։</li></ul></div>
+    <div class="box" style="background:var(--paper)"><h3>Դուք ստուգում եք</h3><ul><li>Արդյո՞ք կանոնն իսկապես դա է նշանակում։ Բացեք պաշտոնական հղումը։</li><li><span class="tag">Օրենսդրության դրությունը՝</span> կամ <span class="tag">Law as of:</span> այն օրն է, որի դրությամբ ներկայացված է օրենքը։ Արդյո՞ք դա Ձեր հարցի համար ճիշտ օրն է։</li><li><span class="tag">չի որոնվել՝</span> կամ <span class="tag">not searched:</span> տեղեկանքում ցույց է տալիս, թե ինչ չի որոնվել։</li><li><span class="tag">Կարծիք՝</span> կամ <span class="tag">View:</span> նշանակում է, որ դա գնահատական է, ոչ թե օրենքի տեքստ։</li><li><span class="tag">Բաց հարց՝</span> կամ <span class="tag">Open:</span> նշանակում է, որ հարցը լուծված չէ։</li><li><span class="tag">{calc: …}</span> նշանակում է, որ ամսաթիվը կամ գումարը հաշվարկված է թվաբանորեն։</li><li><span class="tag">read by eye</span> նշանակում է սկանավորված PDF։ Մեջբերումը համեմատեք դրա հետ։</li></ul></div>
+  </div>
+  <h2 style="margin-top:3.5rem">Մի գրեք հաճախորդների մասին</h2>
+  <p class="intro">ArmLawDesk-ը նախատեսված է միայն հանրային իրավական ակտերի համար (փաստաբանական գաղտնիք)։ Մի՛ գրեք և մի՛ պահեք հաճախորդների անուններ, <code>ՀՎՀՀ</code>-ներ, գործի մանրամասներ կամ փաստաթղթեր։</p>
+  <div class="two">
+    <div class="box bad"><h3>Այսպես մի գրեք</h3><p>«Մեր հաճախորդը՝ «Ալֆա» ՍՊԸ-ն (ՀՎՀՀ 01234567), Կենտրոնական բանկից նամակ է ստացել…»</p></div>
+    <div class="box good"><h3>Գրեք այսպես</h3><p>«Ի՞նչ պարտականություններ ունի բանկը կամ վարկառուն, երբ Կենտրոնական բանկը տեղեկություն է պահանջում»</p></div>
+  </div>
+</div></section>
+
+<section id="help" class="tint"><div class="wrap help">
+  <h2>Եթե խնդիր առաջանա</h2>
+  <details><summary>Թույլտվություն է խնդրում</summary><div class="in"><p>Պաշտոնական տեքստ պահելը կամ <b>work</b> և <b>library</b> թղթապանակներում գրելը սովորական է։ Եթե հարցումը չեք հասկանում, մերժեք և հարցրեք, թե ինչի համար է դա պետք։</p></div></details>
+  <details><summary>Կայքի կողքին գրված է FAILED</summary><div class="in"><p>Այսօր այդ կայքն ինքներդ բացեք, իսկ ավելի ուշ կրկին փորձեք <code>/today</code>։</p></div></details>
+  <details><summary>Պատասխանը սխալ է թվում</summary><div class="in"><p>Գրեք՝ «Ցույց տուր այդ պարբերությունը և հարևան պարբերությունները»։ Եթե սխալ է, հաղորդեք ArmLawDesk-ը կարգավորող անձին։</p></div></details>
+  <details><summary>Շատ երկար է տևում</summary><div class="in"><p>8 կայքի ամբողջական ամփոփումը կարող է տևել մի քանի րոպե։ Կարող եք սահմանափակել մեկ ոլորտով՝ <code>/today Banking</code>։ Մնացած փաստաթղթերը կսպասեն հաջորդ ընդհանուր ամփոփմանը։</p></div></details>
+  <details><summary>Չեմ գտնում իմ փաստաթուղթը</summary><div class="in"><p>Ինտերակտիվ ամփոփումները <b>work/index.html</b>-ում են, համեմատությունները՝ <b>work/redline.html</b>-ում, ստուգված հաշվետվությունները՝ <b>work/</b> թղթապանակում (իսկ Word <code>.docx</code> ֆայլերը՝ ըստ պահանջի), պաշտոնական տեքստերը՝ <b>library/</b>-ում։</p></div></details>
+  <details><summary>Ո՞ր կայքերն է կարդում</summary><div class="in"><p><code>/today</code>-ը դիտարկում է՝ ARLIS, e-Draft, կառավարության որոշումներ (<code>e-gov.am</code>), ՊԵԿ (<code>src.am</code>), Կենտրոնական բանկ (<code>cba.am</code>), ՀԾԿՀ (<code>psrc.am</code>), ՄՊՀ (<code>competition.am</code>) և Սահմանադրական դատարան (<code>concourt.am</code>)։ <code>/memo</code>-ի ժամանակ կատարում է նաև մեկ հարցով որոնում <code>cassationcourt.am</code>-ում (երբ <code>robots.txt</code>-ը թույլ է տալիս) կամ կարդում Ձեր կողմից <b>inbox</b> թղթապանակում դրված PDF/Word դատական ակտերը։ Այն չի հետևում Ազգային ժողովի և Ֆինանսների նախարարության կայքերին։</p></div></details>
+  <details><summary>Տեղադրողի համար (մեկ անգամ՝ Mac կամ Windows համակարգչում)</summary><div class="in">
+    <p><b>Mac համակարգչում (Terminal).</b> տեղադրեք Python-ը և Poppler-ը (PDF-ները որպես տեքստ կարդալու համար), ապա գործարկեք ինքնաստուգումը.</p>
+    <div class="prompt"><code id="p11">xcode-select --install</code><span class="copy"><button type="button" data-copy="p11">Պատճենել</button><span class="tip" role="status"></span></span></div>
+    <div class="prompt"><code id="p12">brew install poppler</code><span class="copy"><button type="button" data-copy="p12">Պատճենել</button><span class="tip" role="status"></span></span></div>
+    <div class="prompt"><code id="p13">python3 tools/selftest.py</code><span class="copy"><button type="button" data-copy="p13">Պատճենել</button><span class="tip" role="status"></span></span></div>
+    <p><b>Windows համակարգչում (PowerShell կամ Command Prompt).</b> տեղադրեք Python 3-ը և Poppler-ը <code>winget</code>-ով, վերագործարկեք տերմինալը և գործարկեք ինքնաստուգումը.</p>
+    <div class="prompt"><code id="p14">winget install Python.Python.3.12</code><span class="copy"><button type="button" data-copy="p14">Պատճենել</button><span class="tip" role="status"></span></span></div>
+    <div class="prompt"><code id="p15">winget install oschwartz10612.Poppler</code><span class="copy"><button type="button" data-copy="p15">Պատճենել</button><span class="tip" role="status"></span></span></div>
+    <div class="prompt"><code id="p16">python tools/selftest.py</code><span class="copy"><button type="button" data-copy="p16">Պատճենել</button><span class="tip" role="status"></span></span></div>
+    <p>Երկու դեպքում էլ պետք է գրվի «selftest passed»։ Գրասենյակի Word ձևաթուղթը պահեք <code>template/firm.docx</code> հասցեում, երբ պատրաստ լինի։ Հետագայում GitHub-ից թարմացնելու համար (առանց Ձեր տեղեկանքներն ու <code>library/</code>-ն կորցնելու) կրկնակի սեղմեք <b>update.command</b> (Mac) կամ <b>update.bat</b> (Windows)։ Claude-ի Team և Enterprise փաթեթներում բովանդակությունը լռելյայն չի օգտագործվում ուսուցման համար. անհատական Pro և Max փաթեթներում նախ անջատեք ուսուցման կարգավորումը գաղտնիության բաժնում։</p>
+  </div></details>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <p lang="hy">Սույն ամփոփումն ու տեքստային համեմատությունը կրում են բացառապես տեղեկատվական բնույթ և չեն հանդիսանում իրավաբանական խորհրդատվություն։ Պարտադիր ստուգեք պաշտոնական հրապարակումը։</p>
+  <p lang="en">This summary and redline comparison are provided for informational purposes only and do not constitute legal advice. Always verify against the official published source.</p>
+</div></footer>
+</body>
+</html>
